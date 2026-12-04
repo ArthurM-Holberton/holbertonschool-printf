@@ -36,6 +36,8 @@ int _printf(const char *format, ...)
 				printed = print_string(&args);
 			else if (*format == '%')
 				printed = print_percent(&args);
+			else if (*format == 'd' || *format == 'i')
+				printed = print_int(&args);
 			else
 			{
 				format--;
