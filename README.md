@@ -29,21 +29,22 @@ Hello Bob! A -42 0 %
 ## Supported conversions
 
  Specifier , Description , Example output 
-| `%c` | Prints one character.  `A` 
-| `%s` | Prints a string. A null string pointer is displayed as (null).  `Bob` 
-| `%%` | Prints a literal percent sign without reading an argument. `%` 
-| `%d` | Prints a signed decimal integer.  `-42` 
-| `%i` | Prints a signed decimal integer, just like `%d`. | `0` |
+
+ `%c`  Prints one character.  `A` 
+ `%s`  Prints a string. A null string pointer is displayed as (null).  `Bob` 
+ `%%`  Prints a literal percent sign without reading an argument. `%` 
+ `%d`  Prints a signed decimal integer.  `-42` 
+ `%i`  Prints a signed decimal integer, just like `%d`.  `0` 
 
 ## Project files
 
  File , Description 
 
- `main.h` | Declares `_printf` and its helper functions, includes `<stdarg.h>`, and uses an include guard. |
- `_printf.c` | Reads the format string, calls the appropriate conversion handler, and calculates the return value. |
- `_putchar.c` | Writes one byte to standard output using `write`. |
- `print_funcs.c` | Contains `print_char`, `print_string`, and `print_percent` for `%c`, `%s`, and `%%`. |
- `print_int.c` | Contains `print_int` and `print_number` for `%d` and `%i`. |
+ `main.h`  Declares `_printf` and its helper functions, includes `<stdarg.h>`, and uses an include guard. 
+ `_printf.c`  Reads the format string, calls the appropriate conversion handler, and calculates the return value. 
+ `_putchar.c`  Writes one byte to standard output using `write`. 
+ `print_funcs.c`  Contains `print_char`, `print_string`, and `print_percent` for `%c`, `%s`, and `%%`. 
+ `print_int.c`  Contains `print_int` and `print_number` for `%d` and `%i`. 
 
 ## How it works
 
@@ -62,7 +63,7 @@ The project targets Ubuntu 20.04 LTS and uses GCC in GNU89 mode. From the projec
 
 gcc -Wall -Werror -Wextra -pedantic -std=gnu89 -Wno-format \
     -c _printf.c _putchar.c print_funcs.c print_int.c
-    
+
 
 The `-c` option produces object files (`.o`). To run the usage example, link those object files with a C file that defines `main`. Keep generated files out of the repository.
 
